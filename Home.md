@@ -9,4 +9,5 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Tiled Map Support](https://github.com/tomcashman/mini2Dx/wiki/Tiled-Map-Support)
 * [Screen-based games](https://github.com/tomcashman/mini2Dx/wiki/Screen-based-games)
 * [Dependency Injection - Singleton Pattern](https://github.com/tomcashman/mini2Dx/wiki/Dependency-Injection---Singleton-Pattern)
+* [Maven Support](https://github.com/tomcashman/mini2Dx/wiki/Maven-Support)
 * [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
