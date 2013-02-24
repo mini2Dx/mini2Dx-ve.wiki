@@ -5,9 +5,6 @@ import org.mini2Dx.core.game.BasicGame;
 import org.mini2Dx.core.game.Mini2DxGame;
 import org.mini2Dx.core.graphics.Graphics;
 
-import com.badlogic.gdx.backends.lwjgl.LwjglApplication;
-import com.badlogic.gdx.backends.lwjgl.LwjglApplicationConfiguration;
-
 public class BasicGameExample extends BasicGame {
 
 	@Override
