@@ -1,1 +1,12 @@
-Welcome to the mini2Dx wiki!
+Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2Dx website](http://www.mini2Dx.org). The following documentation is available here.
+
+* [Setting up your project](https://github.com/tomcashman/mini2Dx/wiki/Setting-up-your-project)
+* [Basic Concepts](https://github.com/tomcashman/mini2Dx/wiki/Basic-Concepts)
+* [The BasicGame class](https://github.com/tomcashman/mini2Dx/wiki/The-BasicGame-class)
+* [Graphics](https://github.com/tomcashman/mini2Dx/wiki/Graphics)
+* [Input Handling](https://github.com/tomcashman/mini2Dx/wiki/Input-Handling)
+* [TrueType Fonts](https://github.com/tomcashman/mini2Dx/wiki/TrueType-Fonts)
+* [Tiled Map Support](https://github.com/tomcashman/mini2Dx/wiki/Tiled-Map-Support)
+* [Screen-based games](https://github.com/tomcashman/mini2Dx/wiki/Screen-based-games)
+* [Dependency Injection - Singleton Pattern](https://github.com/tomcashman/mini2Dx/wiki/Dependency-Injection---Singleton-Pattern)
+* [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
