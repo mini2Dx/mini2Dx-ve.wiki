@@ -1,0 +1,1 @@
+See [LibGDX Input Handling](http://code.google.com/p/libgdx/wiki/InputHandling) documentation.
