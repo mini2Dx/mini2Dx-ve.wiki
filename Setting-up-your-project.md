@@ -1,9 +1,9 @@
 Before you can begin coding, you'll need to set up your development environment. In the guide we'll install Java, an integrated development environment (IDE), LibGDX and mini2Dx.
 
-## Install Java
+## Install Java Development Kit (JDK)
 **Windows**
 
-You can download the latest version of Java from [java.com](http://java.com/en/download/manual.jsp). Once downloaded run the installer.
+You can download the latest version of the JDK from [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Once downloaded run the installer.
 
 **Mac OS X**
 
