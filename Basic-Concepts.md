@@ -10,7 +10,7 @@ This is run when the game starts and is only called once. Here you'll create any
 
 **Update**
 
-This is where your game will apply game logic, update animations, change background music, etc.
+This is where your game will apply game logic, update animations, change background music, etc. The variable called 'delta' is provided and represents the amount of time in seconds since the last update.
 
 **Render**
 
