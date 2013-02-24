@@ -36,6 +36,9 @@ At the core of the mini2Dx library is the Graphics class. This class handles all
 		//Load the sprite from an image
 		sprite = new Sprite(new Texture(Gdx.files.internal("example.png")));
 		sprite.setPosition(24, 24);
+		//Mini2Dx's origin (0,0) is in the top-left corner of the screen
+		//So we need to flip the sprite vertically
+		sprite.flip(false, true);
 	}
 
 	public void render(Graphics g) {
