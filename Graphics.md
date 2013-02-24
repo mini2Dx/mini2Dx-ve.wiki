@@ -1,4 +1,4 @@
-At the core of the mini2Dx library is the Graphics class. This class handles all rendering and associated functions. This class can be called during your render method. The following shows some examples of common render operations. For a full list of functions available, check the [Graphics Javadoc](http://www.mini2Dx.org/javadocs/).
+At the core of the mini2Dx library is the Graphics class. This class handles all rendering and associated functions. This class can be called during your render method. The following shows some examples of common render operations. For a full list of functions available, check the [Graphics Javadoc](http://mini2dx.org/javadoc/org/mini2Dx/core/graphics/Graphics.html).
 
 **Drawing a Rectangle**
 ```java
