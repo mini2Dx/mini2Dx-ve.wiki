@@ -1,6 +1,7 @@
 The current roadmap for mini2Dx is outlined below. This will be modified and updated as time passes.
 
 ## Version 0.8 (beta API)
+_Released February 24th 2013_
 * Initial release
 * Basic and screen-based game support
 * Basic transition effects
@@ -11,15 +12,16 @@ The current roadmap for mini2Dx is outlined below. This will be modified and upd
 ## Version 0.9 (beta API)
 * Prototype dependency injection
 * Qualified dependency injection
-* More transition effects
-* More geometric shapes
+* Performance improvements
 
 ## Version 0.9.9 (API freeze)
 * Isometric Tiled Map Support
-* Performance improvements via sprite caches
+* More transition effects
+* More geometric shapes
 
 ## Version 1.0
 * Stable 1.0 release
 
 ## Post-1.0
 * Hexagonal Tiled Map Support
+* Particle Support
