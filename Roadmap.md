@@ -11,13 +11,15 @@ _Released February 24th 2013_
 
 ## Version 0.9 (beta API)
 * Prototype dependency injection
-* Qualified dependency injection
 * Performance improvements
+* More geometric shapes
+* Entity-Component-System API
+* Quad trees
 
 ## Version 0.9.9 (API freeze)
 * Isometric Tiled Map Support
 * More transition effects
-* More geometric shapes
+* Qualified dependency injection
 
 ## Version 1.0
 * Stable 1.0 release
