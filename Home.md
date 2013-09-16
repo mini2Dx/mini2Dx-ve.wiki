@@ -9,6 +9,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [The BasicGame class](https://github.com/tomcashman/mini2Dx/wiki/The-BasicGame-class)
 * [Graphics](https://github.com/tomcashman/mini2Dx/wiki/Graphics)
 * [Input Handling](https://github.com/tomcashman/mini2Dx/wiki/Input-Handling)
+* [Moving a sprite across the screen](https://github.com/tomcashman/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
 * [TrueType Fonts](https://github.com/tomcashman/mini2Dx/wiki/TrueType-Fonts)
 * [Tiled Map Support](https://github.com/tomcashman/mini2Dx/wiki/Tiled-Map-Support)
 * [Screen-based games](https://github.com/tomcashman/mini2Dx/wiki/Screen-based-games)
