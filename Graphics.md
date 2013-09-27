@@ -20,16 +20,6 @@ Note that when rendering, the origin (0,0) is at the top-left corner of the scre
 	}
 ```
 
-**Filling a Rectangle**
-```java
-	public void render(Graphics g) {
-		//Set the color to red
-		g.setColor(Color.RED);
-		//Fill a red rectangle at 32,32 with width and height of 64 pixels
-		g.fillRect(32, 32, 64, 64);
-	}
-```
-
 **Drawing a sprite**
 ```java
 	Sprite sprite;
