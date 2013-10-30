@@ -10,11 +10,19 @@ _Released February 24th 2013_
 * Maven support
 
 ## Version 0.9 (beta API)
-* Prototype dependency injection
+_Released October 30th 2013_
+* Annotation-based dependency injection (Singleton + Prototype)
 * Performance improvements
+* API improvements
 * More geometric shapes
 * Entity-Component-System API
 * Quad trees
+* CrossFadingMusicLoop utility class
+
+## Version 0.9.1 (beta API)
+* Object serialisation to/from XML
+* More utility classes
+* Maven archetype
 
 ## Version 0.9.9 (API freeze)
 * Isometric Tiled Map Support
