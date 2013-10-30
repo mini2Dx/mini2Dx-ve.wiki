@@ -1,6 +1,5 @@
 Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2Dx website](http://www.mini2Dx.org). The following documentation is available here.
 
-* [Maven Support](https://github.com/tomcashman/mini2Dx/wiki/Maven-Support)
 * [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
 
 **0.9 Documentation**
@@ -14,6 +13,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Tiled Map Support](https://github.com/tomcashman/mini2Dx/wiki/Tiled-Map-Support)
 * [Screen-based games](https://github.com/tomcashman/mini2Dx/wiki/Screen-based-games)
 * [Dependency Injection](https://github.com/tomcashman/mini2Dx/wiki/Dependency-Injection)
+* [Maven Support](https://github.com/tomcashman/mini2Dx/wiki/Maven-Support-0.9-release)
 
 **0.8 Documentation**
 * [Setting up your project](https://github.com/tomcashman/mini2Dx/wiki/Setting-up-your-project)
@@ -25,3 +25,4 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Tiled Map Support](https://github.com/tomcashman/mini2Dx/wiki/Tiled-Map-Support)
 * [Screen-based games](https://github.com/tomcashman/mini2Dx/wiki/Screen-based-games-0.8-release)
 * [Dependency Injection - Singleton Pattern](https://github.com/tomcashman/mini2Dx/wiki/Dependency-Injection-Singleton-Pattern-0.8-release)
+* [Maven Support](https://github.com/tomcashman/mini2Dx/wiki/Maven-Support-0.8-release)
