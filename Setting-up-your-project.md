@@ -21,7 +21,7 @@ Download the Eclipse IDE for Java Developers from the [Eclipse downloads page](h
 
 ## Install LibGDX
 
-Next, follow the [LibGDX setup guide](http://code.google.com/p/libgdx/wiki/ProjectSetup) to setup your game projects manually.
+mini2Dx requires [LibGDX version 0.9.8](http://libgdx.badlogicgames.com/releases/). Follow the [LibGDX setup guide](http://code.google.com/p/libgdx/wiki/ProjectSetup) to setup your game projects manually.
 
 ## Install mini2Dx
 
