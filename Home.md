@@ -2,7 +2,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 
 * [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
 
-**0.9 Documentation**
+**0.9.1 Documentation**
 * [Setting up your project](https://github.com/tomcashman/mini2Dx/wiki/Setting-up-your-project)
 * [Basic Concepts](https://github.com/tomcashman/mini2Dx/wiki/Basic-Concepts)
 * [The BasicGame class](https://github.com/tomcashman/mini2Dx/wiki/The-BasicGame-class)
@@ -13,7 +13,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Tiled Map Support](https://github.com/tomcashman/mini2Dx/wiki/Tiled-Map-Support)
 * [Screen-based games](https://github.com/tomcashman/mini2Dx/wiki/Screen-based-games)
 * [Dependency Injection](https://github.com/tomcashman/mini2Dx/wiki/Dependency-Injection)
-* [Maven Support](https://github.com/tomcashman/mini2Dx/wiki/Maven-Support-0.9-release)
+* [Maven Support](https://github.com/tomcashman/mini2Dx/wiki/Maven-Support-0.9.1-release)
 
 **0.8 Documentation**
 * [Setting up your project](https://github.com/tomcashman/mini2Dx/wiki/Setting-up-your-project)
