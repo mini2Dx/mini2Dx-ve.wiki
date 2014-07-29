@@ -11,12 +11,12 @@ Mini2Dx provides Maven support through our own Nexus installation. The following
 		<repository>
 			<id>mini2Dx-thirdparty</id>
 			<name>mini2Dx-thirdparty</name>
-			<url>http://mini2dx.org/nexus/content/repositories/thirdparty</url>
+			<url>http://maven.mini2dx.org/content/repositories/thirdparty</url>
 		</repository>
 		<repository>
 			<id>mini2Dx</id>
 			<name>mini2Dx</name>
-			<url>http://mini2dx.org/nexus/content/repositories/releases</url>
+			<url>http://maven.mini2dx.org/content/repositories/releases</url>
 		</repository>
 	</repositories>
 ```
