@@ -5,10 +5,6 @@ Mini2Dx provides Maven support through our own Nexus installation. The following
 ```xml
 	<repositories>
 		<repository>
-			<id>gdx-nightlies</id>
-			<url>http://libgdx.badlogicgames.com/nightlies/maven</url>
-		</repository>
-		<repository>
 			<id>mini2Dx-thirdparty</id>
 			<name>mini2Dx-thirdparty</name>
 			<url>http://maven.mini2dx.org/content/repositories/thirdparty</url>
