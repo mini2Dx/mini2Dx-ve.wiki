@@ -11,7 +11,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Moving a sprite across the screen](https://github.com/mini2Dx/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
 * [TrueType Fonts](https://github.com/mini2Dx/mini2Dx/wiki/TrueType-Fonts)
 * [Tiled map support](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Map-Support)
-* Screen-based games
+* [Screen-based games](https://github.com/mini2Dx/mini2Dx/wiki/Screen-based-games)
 * [Storing save games and other data](https://github.com/mini2Dx/mini2Dx/wiki/Storing-save-games-and-other-data)
 * [Dependency injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
 
