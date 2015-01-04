@@ -3,9 +3,9 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
 
 **0.10.x Documentation**
-* Setting up your project
+* [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
 * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
-* A basic game class
+* [A basic game class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
 * [Graphics](https://github.com/mini2Dx/mini2Dx/wiki/Graphics)
 * [Input handling](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
 * [Moving a sprite across the screen](https://github.com/mini2Dx/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
@@ -14,7 +14,6 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * Screen-based games
 * Storing save games and other data
 * Dependency injection
-* Maven support
 
 **Older Documentation**
 
