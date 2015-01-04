@@ -12,7 +12,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [TrueType Fonts](https://github.com/mini2Dx/mini2Dx/wiki/TrueType-Fonts)
 * [Tiled map support](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Map-Support)
 * Screen-based games
-* Storing save games and other data
+* [Storing save games and other data](https://github.com/mini2Dx/mini2Dx/wiki/Storing-save-games-and-other-data)
 * Dependency injection
 
 **Older Documentation**
