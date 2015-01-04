@@ -7,7 +7,7 @@
 * [Moving a sprite across the screen](https://github.com/mini2Dx/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
 * [TrueType Fonts](https://github.com/mini2Dx/mini2Dx/wiki/TrueType-Fonts)
 * [Tiled Map Support](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Map-Support)
-* [Screen-based games](https://github.com/mini2Dx/mini2Dx/wiki/Screen-based-games-0.9.x)
+* [Screen-based games](https://github.com/mini2Dx/mini2Dx/wiki/Screen-based-games)
 * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection-0.9.x)
 * [Maven Support](https://github.com/mini2Dx/mini2Dx/wiki/Maven-Support-0.9.x)
 
