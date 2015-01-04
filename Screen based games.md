@@ -1,6 +1,6 @@
 It is easier to split the various parts of a game into multiple game screen, e.g. LoadingScreen, MainMenuScreen, InGameScreen, etc.
 
-Mini2Dx provides the ScreenBasedGame class to allow for implementation of this. In the example below the developer has implemented a game with two screens; A loading screen and an in-game screen.
+Mini2Dx provides the ScreenBasedGame class to allow for implementation of this. In the example below the developer has implemented a game with two screens; A loading screen and an in-game screen. The game will start on the loading screen and fade to the in-game screen after 4 seconds.
 
 ```java
 public class ExampleGame extends ScreenBasedGame {
