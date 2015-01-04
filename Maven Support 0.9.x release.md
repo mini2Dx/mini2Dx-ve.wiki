@@ -23,22 +23,22 @@ Mini2Dx provides Maven support through our own Nexus installation. The following
 			<dependency>
 				<groupId>org.mini2Dx</groupId>
 				<artifactId>mini2Dx-core</artifactId>
-				<version>0.9.1</version>
+				<version>0.9.2</version>
 			</dependency>
 			<dependency>
 				<groupId>org.mini2Dx</groupId>
 				<artifactId>mini2Dx-tiled</artifactId>
-				<version>0.9.1</version>
+				<version>0.9.2</version>
 			</dependency>
 			<dependency>
 				<groupId>org.mini2Dx</groupId>
 				<artifactId>mini2Dx-dependency-injection</artifactId>
-				<version>0.9.1</version>
+				<version>0.9.2</version>
 			</dependency>
 			<dependency>
 				<groupId>org.mini2Dx</groupId>
 				<artifactId>mini2Dx-ecs</artifactId>
-				<version>0.9.1</version>
+				<version>0.9.2</version>
 			</dependency>
 		</dependencies>
 ```
@@ -49,7 +49,7 @@ In your desktop project, add the desktop-specific mini2Dx dependencies.
 			<dependency>
 				<groupId>org.mini2Dx</groupId>
 				<artifactId>mini2Dx-dependency-injection-desktop</artifactId>
-				<version>0.9.1</version>
+				<version>0.9.2</version>
 			</dependency>
 		</dependencies>
 ```
@@ -60,7 +60,7 @@ In your Android project, add the Android-specific mini2Dx dependencies.
 			<dependency>
 				<groupId>org.mini2Dx</groupId>
 				<artifactId>mini2Dx-dependency-injection-android</artifactId>
-				<version>0.9.1</version>
+				<version>0.9.2</version>
 			</dependency>
 		</dependencies>
 ```
