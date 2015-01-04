@@ -1,3 +1,4 @@
+* [Home](https://github.com/mini2Dx/mini2Dx/wiki)
 * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
 * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
 * [A basic game class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
