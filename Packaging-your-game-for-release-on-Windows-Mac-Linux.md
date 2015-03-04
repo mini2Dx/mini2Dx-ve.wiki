@@ -55,3 +55,11 @@ project(":game-desktop") {
         }
     }
 ```
+
+Finally, you can create your native launcher by running the following command.
+
+```bash
+gradle clean build bundleNative
+```
+
+**Note: This will only generate the native launcher for the current platform. You will need to run this on Windows to generate the Windows exe, on Mac OS X to generate the Mac OS X app, etc.**
