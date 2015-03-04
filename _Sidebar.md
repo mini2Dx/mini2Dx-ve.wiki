@@ -10,3 +10,4 @@
 * [Screen-based games](https://github.com/mini2Dx/mini2Dx/wiki/Screen-based-games)
 * [Storing save games and other data](https://github.com/mini2Dx/mini2Dx/wiki/Storing-save-games-and-other-data)
 * [Dependency injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
+* [Releasing on desktop](https://github.com/mini2Dx/mini2Dx/wiki/Packaging-your-game-for-release-on-Windows-Mac-Linux)
