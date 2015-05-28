@@ -1,13 +1,24 @@
-* [Home](https://github.com/mini2Dx/mini2Dx/wiki)
-* [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
-* [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
-* [A basic game class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
-* [Graphics](https://github.com/mini2Dx/mini2Dx/wiki/Graphics)
-* [Input handling](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
-* [Moving a sprite across the screen](https://github.com/mini2Dx/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
-* [TrueType Fonts](https://github.com/mini2Dx/mini2Dx/wiki/TrueType-Fonts)
-* [Tiled map support](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Map-Support)
-* [Screen-based games](https://github.com/mini2Dx/mini2Dx/wiki/Screen-based-games)
-* [Storing save games and other data](https://github.com/mini2Dx/mini2Dx/wiki/Storing-save-games-and-other-data)
-* [Dependency injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
-* [Releasing on desktop](https://github.com/mini2Dx/mini2Dx/wiki/Packaging-your-game-for-release-on-Windows-Mac-Linux)
+* Getting Started
+  * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
+  * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
+  * [The BasicGame class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
+* Graphics
+  * [Graphics](https://github.com/mini2Dx/mini2Dx/wiki/Graphics)
+  * Moving a character across the screen
+  * Fonts
+  * Tiled Maps
+* Gameplay
+  * [Handling Input](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
+  * Handling Collisions
+* Data
+  * Saving and loading player data
+  * Converting objects to/from JSON
+  * Converting objects to/from XML
+* Structuring your code
+  * ScreenBasedGame
+  * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
+* Releasing your game
+  * Windows and Linux
+  * Mac OS X
+  * Android
+  * iOS
