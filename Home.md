@@ -5,7 +5,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 
 **1.0.x Documentation**
 * Getting Started
-  * Setting up your project
+  * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
   * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
   * [The BasicGame class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
 * Graphics
