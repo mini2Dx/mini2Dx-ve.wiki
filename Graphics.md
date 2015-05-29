@@ -52,3 +52,15 @@ Note that when rendering, the origin (0,0) is at the top-left corner of the scre
 		g.rotate(-90f);
 	}
 ```
+
+**Scaling rendering**
+```java
+	public void render(Graphics g) {
+		//Double the scale of everything
+		g.scale(2f, 2f);
+		//Draw 'Hello, world!' at 32,32 - due to scaling it renders at 64,64 and twice the normal size
+		g.drawString("Hello, world!", 32, 32);
+		//Undo the scaling
+		g.scale(0.5f, 0.5f);
+	}
+```
