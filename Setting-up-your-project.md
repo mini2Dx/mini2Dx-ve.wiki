@@ -36,8 +36,7 @@ LibGDX Extensions <- The LibGDX extensions you would like to use
 Fill out the form and click 'Generate' to generate your project. You are now ready to import the project into your IDE.
 * [Importing into Eclipse](https://github.com/mini2Dx/mini2Dx/wiki/Eclipse)
 * [Importing into IntelliJ](https://github.com/mini2Dx/mini2Dx/wiki/IntelliJ)
-* [Importing into NetBeans](https://github.com/mini2Dx/mini2Dx/wiki/NetBeans)
-* Using the command line
+* [Using the command line](https://github.com/mini2Dx/mini2Dx/wiki/Command-Line)
 
 ## Project Layout
 
