@@ -17,6 +17,19 @@ Unzip the tool and run the app. The following window will appear.
 
 ![mini2Dx Project Generator](https://raw.githubusercontent.com/wiki/mini2Dx/mini2Dx/images/project-generator.png)
 
+```
+Name              <- The name of your game, e.g. 'Space Invaders'
+Game Identifier   <- A unique identifier for your game. This is used by mini2Dx when publishing your game
+                    (to the App Stores, Steam, etc.) and for determining where player data is stored. 
+                    This is usually a reverse domain name; e.g. com.taito.spaceinvaders
+Package           <- The Java package your game classes will be coded in, e.g. com.taito.spaceinvaders
+Game Class        <- The name of your mini2Dx game class, e.g. SpaceInvadersGame
+Destination       <- The folder to generate your project in
+Android SDK       <- If making an Android game, this should be the path to your Android SDK folder
+Sub-projects      <- Which platforms you want to deploy your game to
+LibGDX Extensions <- The LibGDX extensions you would like to use
+```
+
 **Warning: If you want to add platforms later, you'll have to do it manually**
 
 Fill out the form and click 'Generate' to generate your project. You are now ready to import the project into your IDE.
