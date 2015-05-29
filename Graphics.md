@@ -20,6 +20,14 @@ Note that when rendering, the origin (0,0) is at the top-left corner of the scre
 	}
 ```
 
+**Drawing text**
+```java
+	public void render(Graphics g) {
+		//Draw 'Hello, world!' at 32,32
+		g.drawString("Hello, world!", 32, 32);
+	}
+```
+
 **Drawing a sprite**
 ```java
 	Sprite sprite;
@@ -42,8 +50,6 @@ Note that when rendering, the origin (0,0) is at the top-left corner of the scre
 **Rotating rendering**
 ```java
 	public void render(Graphics g) {
-		//Draw 'Hello, world!' at 32,32
-		g.drawString("Hello, world!", 32, 32);
 		//Rotate the canvas 90 degrees for any rendering call after this
 		g.rotate(90f);
 		//Draw 'Hello, world!' at 32,32 on the rotated canvas - top left corner of screen
