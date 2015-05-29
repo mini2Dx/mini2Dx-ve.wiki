@@ -1,6 +1,7 @@
 ## Prerequisites
 
 * [Java Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+* [Android SDK](http://developer.android.com/sdk/installing/index.html?pkg=tools) (If developing for Android)
 
 **Note:** mini2Dx will be sticking with Java 7 until Android fully supports Java 8.
 
@@ -33,9 +34,9 @@ LibGDX Extensions <- The LibGDX extensions you would like to use
 **Warning: If you want to add platforms later, you'll have to do it manually**
 
 Fill out the form and click 'Generate' to generate your project. You are now ready to import the project into your IDE.
-* Importing into Eclipse
-* Importing into IntelliJ
-* Importing into NetBeans
+* [Importing into Eclipse](https://github.com/mini2Dx/mini2Dx/wiki/Eclipse)
+* [Importing into IntelliJ](https://github.com/mini2Dx/mini2Dx/wiki/IntelliJ)
+* [Importing into NetBeans](https://github.com/mini2Dx/mini2Dx/wiki/NetBeans)
 * Using the command line
 
 ## Project Layout
