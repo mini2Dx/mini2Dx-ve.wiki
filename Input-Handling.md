@@ -1,1 +1,1 @@
-See [LibGDX Input Handling](http://code.google.com/p/libgdx/wiki/InputHandling) documentation.
+See [LibGDX Input Handling](https://github.com/libgdx/libgdx/wiki/Input-handling) documentation.
