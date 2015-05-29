@@ -8,11 +8,13 @@ Our game logic must perform animations, calculations, etc. at a constant rate re
 
 ```
 --------------------------------------> TIME
--    -    -    -    -    -    -    -    UPDATE
+-    -    -    -    -    - -  -    -    UPDATE
    -    -   -   -   -   -    -    -     RENDER
 ```
 
-If render occurs between halfway between updates and a character is at 0,0 is moving 4 pixels horizontally between updates, then when render is called the character should be rendered at 2,0. This is what interpolation achieves.
+If render occurs between halfway between updates and a character at 0,0 is moving 4 pixels horizontally between updates, then when render is called the character should be rendered at 2,0. This is what interpolation achieves.
+
+For more information on time steps and interpolation see the [Fix your timestep](http://gafferongames.com/game-physics/fix-your-timestep/) article; mini2Dx is based on the last implementation.
 
 ## The Game Loop
 
@@ -33,11 +35,3 @@ This is where your game calculates the render coordinates of your sprites. The v
 **Render**
 
 This is where you'll draw you game to the screen.
-
-## Dependency Injection
-
-Dependency Injection is often used in enterprise applications via frameworks such as [Spring](http://www.springsource.org) or [Guice](http://code.google.com/p/google-guice/). However it solves a problem often encountered in video game development:
-
-"Where and when should I connect my components together?"
-
-In mini2Dx you can place annotations on your objects to define how they are connected to each other and set up all the connections using the GameContext class. This is also useful for swapping component implementations for different platforms. This is further explained in the Dependency Injection Tutorial.
