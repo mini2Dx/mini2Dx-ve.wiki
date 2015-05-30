@@ -1,3 +1,5 @@
+[Wiki Homepage](https://github.com/mini2Dx/mini2Dx/wiki)
+
 **Getting Started**
 
 * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
@@ -10,7 +12,7 @@
 **Graphics**
 * [Graphics](https://github.com/mini2Dx/mini2Dx/wiki/Graphics)
 * Moving a character across the screen
-* Fonts
+* [Fonts](https://github.com/mini2Dx/mini2Dx/wiki/Fonts)
 * Tiled Maps
 
 **Gameplay**
