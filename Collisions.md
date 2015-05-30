@@ -2,7 +2,7 @@ mini2Dx provides several classes for storing collision data depending on how you
 
 ## Quads
 
-The Quad and CollisionPoint classes are useful if all your objects are moving freely and their collision area is represented by a point coordinate.
+The [Quad](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/collisions/Quad.html) and [CollisionPoint](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/engine/geom/CollisionPoint.html) classes are useful if all your objects are moving freely and their collision area is represented by a point coordinate.
 
 ```java
 Quad<CollisionPoint> collisions = new Quad<CollisionPoint>();
@@ -16,7 +16,7 @@ collisions.getElementsWithinRegion(collisionsInArea, new Rectangle(0f, 0f, 2f, 2
 
 ## RegionQuads
 
-The RegionQuad and CollisionBox classes are useful if all your objects are moving freely and their collision area is represented by a rectangle.
+The [RegionQuad](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/collisions/RegionQuad.html) and [CollisionBox](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/engine/geom/CollisionBox.html) classes are useful if all your objects are moving freely and their collision area is represented by a rectangle.
 
 ```java
 RegionQuad<CollisionBox> collisions = new RegionQuad<CollisionBox>();
