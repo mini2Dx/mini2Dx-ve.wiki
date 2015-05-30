@@ -25,7 +25,7 @@
 * Converting objects to/from XML
 
 **Structuring your code**
-* ScreenBasedGame
+* [ScreenBasedGame](https://github.com/mini2Dx/mini2Dx/wiki/ScreenBasedGame)
 * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
 
 **Releasing your game**
