@@ -17,7 +17,7 @@ The will create an folder under ```desktop/build/windows``` which will contain a
 Run the following command to generate an executable of your game.
 
 ```
-gradlew clean build bundleNative
+./gradlew clean build bundleNative
 ```
 
 The will create an folder under ```desktop/build/linux``` which will contain all the files you need to include to distribute your game. Your game can be launched using the binary file in the folder.
