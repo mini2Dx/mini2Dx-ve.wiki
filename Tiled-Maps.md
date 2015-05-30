@@ -43,3 +43,11 @@ public class GameMap extends TiledMap {
 	}
 }
 ```
+
+**Disposing of a TiledMap**
+
+When you're finishing with your TiledMap instance, it is good practice to dispose of the resource and free up memory.
+
+```java
+tiledMap.dispose();
+```
