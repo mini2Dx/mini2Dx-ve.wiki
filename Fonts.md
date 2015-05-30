@@ -1,4 +1,6 @@
-Mini2Dx has support for TrueTypeFonts through the freetype LibGDX extension. However, due to mini2Dx placing its origin in the top left corner of the screen, all fonts loaded will be upside-down when rendered.
+Mini2Dx has support for TrueTypeFonts through the freetype LibGDX extension.
+
+**Note:** Due to mini2Dx placing its origin in the top left corner of the screen (LibGDX places its origin on the bottom left), all fonts have to be flipped when loaded.
 
 **Loading a font**
 ```java
