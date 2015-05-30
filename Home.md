@@ -15,7 +15,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [Graphics](https://github.com/mini2Dx/mini2Dx/wiki/Graphics)
   * Moving a character across the screen
   * [Fonts](https://github.com/mini2Dx/mini2Dx/wiki/Fonts)
-  * Tiled Maps
+  * [Tiled Maps](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Maps)
 * Gameplay
   * [Handling Input](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
   * Handling Collisions
