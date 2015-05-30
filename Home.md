@@ -18,7 +18,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [Tiled Maps](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Maps)
 * Gameplay
   * [Handling Input](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
-  * Handling Collisions
+  * [Collisions](https://github.com/mini2Dx/mini2Dx/wiki/Collisions)
 * Data
   * Saving and loading player data
   * [Converting objects to/from JSON](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-JSON)
