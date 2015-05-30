@@ -13,7 +13,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [The BasicGame class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
 * Graphics
   * [Graphics](https://github.com/mini2Dx/mini2Dx/wiki/Graphics)
-  * Moving a character across the screen
+  * [Moving a sprite across the screen](https://github.com/mini2Dx/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
   * [Fonts](https://github.com/mini2Dx/mini2Dx/wiki/Fonts)
   * [Tiled Maps](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Maps)
 * Gameplay
