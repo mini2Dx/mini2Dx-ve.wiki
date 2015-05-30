@@ -25,6 +25,7 @@ The following code shows how to load a Tiled map named 'example.tmx' and render 
 ```
 
 **Rendering sprites between layers**
+
 Developers can extend the TiledMap class to allow for rendering of characters between layers and during map rendering.
 
 ```java
