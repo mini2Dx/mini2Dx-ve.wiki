@@ -1,5 +1,3 @@
-## Releasing on Mac OS X
-
 **Note:** You must be on Mac OS X to package your game for Mac OS X
 
 First, it is recommended to include a Java Runtime Environment in your packaged Mac app to simplify installation for players. This is also required if you want to distribute your game on the Mac app store. To do this, add the withJre option the app section of your build.gradle file, for example:
