@@ -15,7 +15,7 @@ First, it is recommended to include a Java Runtime Environment in your packaged 
 Run the following command to generate an executable of your game.
 
 ```
-gradlew clean build bundleNative
+./gradlew clean build bundleNative
 ```
 
 The will create an folder under ```desktop/build/mac``` which will a .app of your game.
@@ -35,7 +35,7 @@ certtool y | grep Developer\ ID
 Once you have found the certificate name, e.g. ```Developer ID Application: Your Name (XXXXXXXXXX)```, you can use the codesign tool to sign your app and verify the signing against the Gatekeeper application. Here's an example set of commands for doing this.
 
 ```sh
-gradlew clean build bundleNative
+./gradlew clean build bundleNative
 cd desktop/build/mac
 
 //Note: The following command is only needed if you included a JRE
