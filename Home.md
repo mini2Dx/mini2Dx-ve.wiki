@@ -21,8 +21,8 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * Handling Collisions
 * Data
   * Saving and loading player data
-  * Converting objects to/from JSON
-  * Converting objects to/from XML
+  * [Converting objects to/from JSON](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-JSON)
+  * [Converting objects to/from XML](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-XML)
 * Structuring your code
   * [ScreenBasedGame](https://github.com/mini2Dx/mini2Dx/wiki/ScreenBasedGame)
   * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
