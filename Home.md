@@ -28,7 +28,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
 * Releasing your game
   * [Windows and Linux](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Windows-and-Linux)
-  * Mac OS X
+  * [Mac OS X](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Mac-OS-X)
   * Android
   * iOS
 
