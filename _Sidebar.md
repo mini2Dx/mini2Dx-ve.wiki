@@ -30,6 +30,6 @@
 
 **Releasing your game**
 * [Windows and Linux](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Windows-and-Linux)
-* Mac OS X
+* [Mac OS X](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Mac-OS-X)
 * Android
 * iOS
