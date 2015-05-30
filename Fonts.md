@@ -5,11 +5,21 @@ Mini2Dx has support for TrueTypeFonts through the freetype LibGDX extension.
 **Loading a font**
 ```java
 //Generate a font object for font.ttf at size 40px
+FreeTypeFontParameter parameter = new FreeTypeFontParameter();
+parameter.size = 40;
+parameter.flip = true;
+
+//The following settings allow the font to scale smoothly
+parameter.magFilter = TextureFilter.Linear;
+parameter.minFilter = TextureFilter.Linear;
+
 FreeTypeFontGenerator generator = new FreeTypeFontGenerator(Gdx.files.internal("font.ttf"));
-BitmapFont font = generator.generateFont(40, FreeTypeFontGenerator.DEFAULT_CHARS, true);
+
+Font myFont = generator.generateFont(parameter);
+myFont.setUseIntegerPositions(false);
 ```
 
-**Setting a font as the Graphics context font**
+**Using the font during rendering**
 ```java
 	public void render(Graphics g) {
 		//Set the graphics font
@@ -17,10 +27,4 @@ BitmapFont font = generator.generateFont(40, FreeTypeFontGenerator.DEFAULT_CHARS
 		//Draw using the font
 		g.drawString("Hello, world!", 32, 32);
 	}
-```
-
-**Allowing the font to scale smoothly**
-```java
-font.setUseIntegerPositions(false);
-font.getRegion().getTexture().setFilter(TextureFilter.Linear, TextureFilter.Linear);
 ```
