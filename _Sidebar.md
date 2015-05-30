@@ -17,7 +17,7 @@
 
 **Gameplay**
 * [Handling Input](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
-* Handling Collisions
+* [Collisions](https://github.com/mini2Dx/mini2Dx/wiki/Collisions)
 
 **Data**
 * Saving and loading player data
