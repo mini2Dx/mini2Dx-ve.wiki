@@ -20,7 +20,7 @@
 * [Collisions](https://github.com/mini2Dx/mini2Dx/wiki/Collisions)
 
 **Data**
-* Saving and loading player data
+* [Saving and loading player data](https://github.com/mini2Dx/mini2Dx/wiki/Saving-and-loading-player-data)
 * [Converting objects to/from JSON](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-JSON)
 * [Converting objects to/from XML](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-XML)
 
