@@ -8,4 +8,7 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 ## Version 1.1.0
 * Utilities for mapping collisions from TiledMap layers
 * Isometric TiledMap support
+
+## Version 1.2.0
+* Utilities for building user interfaces
 * Hexagonal TiledMap support
