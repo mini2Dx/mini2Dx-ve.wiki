@@ -7,7 +7,7 @@ First, it is recommended to include a Java Runtime Environment in your packaged 
         app {
             //...
 
-            withJre("/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home")
+            withJre("${org.gradle.internal.jvm.Jvm.current().javaHome}")
         }
 //...
 ```
