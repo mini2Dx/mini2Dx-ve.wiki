@@ -38,9 +38,9 @@ To build your code, execute the following command.
 
 **Desktop**
 
-Windows: ```gradlew.bat desktop:run```
+Windows: ```gradlew.bat launchDesktop```
 
-Mac OS X / Linux: ```gradlew desktop:run```
+Mac OS X / Linux: ```gradlew launchDesktop```
 
 **Android**
 
