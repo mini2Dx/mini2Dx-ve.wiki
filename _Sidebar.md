@@ -6,6 +6,7 @@
   * [Importing into Eclipse](https://github.com/mini2Dx/mini2Dx/wiki/Eclipse)
   * [Importing into IntelliJ](https://github.com/mini2Dx/mini2Dx/wiki/IntelliJ)
   * [Using the command line](https://github.com/mini2Dx/mini2Dx/wiki/Command-Line)
+  * [Updating mini2Dx](https://github.com/mini2Dx/mini2Dx/wiki/Updating-mini2Dx)
 * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
 * [The BasicGame class](https://github.com/mini2Dx/mini2Dx/wiki/BasicGame-class)
 
