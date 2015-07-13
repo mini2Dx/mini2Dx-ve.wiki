@@ -52,7 +52,8 @@ local.properties           <- Intellij only file, defines android sdk location
 
 core/
     build.gradle           <- Gradle build file for core project
-    src/                   <- Source folder for all your game's code
+    src/main/java          <- Source folder for all your game's code
+    assets/                <- contains for your graphics, audio, etc.  Shared with other projects.
 
 desktop/
     build.gradle           <- Gradle build file for desktop project
@@ -61,7 +62,6 @@ desktop/
 android/
     build.gradle           <- Gradle build file for android project
     AndroidManifest.xml    <- Android specific config
-    assets/                <- contains for your graphics, audio, etc.  Shared with other projects.
     res/                   <- contains icons for your app and other resources
     src/                   <- Source folder for your Android project, contains Android launcher class
 
