@@ -3,7 +3,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
 * [Versioning](https://github.com/mini2Dx/mini2Dx/wiki/mini2Dx-Versioning)
 
-**1.0.x Documentation**
+**1.x.x Documentation**
 * Getting Started
   * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
     * [Importing into Eclipse](https://github.com/mini2Dx/mini2Dx/wiki/Eclipse)
@@ -21,6 +21,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * Gameplay
   * [Handling Input](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
   * [Collisions](https://github.com/mini2Dx/mini2Dx/wiki/Collisions)
+  * [Covert TiledMap data into collisions](https://github.com/mini2Dx/mini2Dx/wiki/Convert-TiledMap-data-into-collisions)
 * Data
   * [Saving and loading player data](https://github.com/mini2Dx/mini2Dx/wiki/Saving-and-loading-player-data)
   * [Converting objects to/from JSON](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-JSON)
