@@ -20,6 +20,7 @@
 **Gameplay**
 * [Handling Input](https://github.com/mini2Dx/mini2Dx/wiki/Input-Handling)
 * [Collisions](https://github.com/mini2Dx/mini2Dx/wiki/Collisions)
+* [Convert TiledMap data into collisions](https://github.com/mini2Dx/mini2Dx/wiki/Convert-TiledMap-data-into-collisions)
 
 **Data**
 * [Saving and loading player data](https://github.com/mini2Dx/mini2Dx/wiki/Saving-and-loading-player-data)
