@@ -50,7 +50,7 @@ It is possible to merge collisions together to reduce the space and time complex
 collisionMapper.mapAndMergeCollisionsByLayer(quadTree, tiledMap, "TileLayerName");
 ```
 
-By default this will only merge tiles with the same tile ID (i.e. the same texture). To apply more complex merges, implement the TiledCollisionMerger interface and pass it to the TiledCollisionMapper constructor.
+By default this will only merge tiles with the same tile ID (i.e. the same texture). To apply more complex merges, implement the [TiledCollisionMerger](http://mini2dx.org/javadoc/1.1.0/org/mini2Dx/tiled/collisions/TiledCollisionMerger.html) interface and pass it to the TiledCollisionMapper constructor.
 
 ```java
 MyTiledCollisionMerger tiledCollisionMerger = new MyTiledCollisionMerger();
