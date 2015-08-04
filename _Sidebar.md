@@ -23,6 +23,7 @@
 * [Convert TiledMap data into collisions](https://github.com/mini2Dx/mini2Dx/wiki/Convert-TiledMap-data-into-collisions)
 
 **Data**
+* [Asset Management](https://github.com/mini2Dx/mini2Dx/wiki/Asset-Management)
 * [Saving and loading player data](https://github.com/mini2Dx/mini2Dx/wiki/Saving-and-loading-player-data)
 * [Converting objects to/from JSON](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-JSON)
 * [Converting objects to/from XML](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-XML)
