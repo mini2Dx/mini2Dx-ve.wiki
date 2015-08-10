@@ -14,6 +14,8 @@ Our game logic must perform animations, calculations, etc. at a constant rate re
 
 If render occurs between halfway between updates and a character at 0,0 is moving 4 pixels horizontally between updates, then when render is called the character should be rendered at 2,0. This is what interpolation achieves.
 
+**Note:** It is also possible for multiple updates to occur before an interpolation and render call.
+
 For more information on time steps and interpolation see the [Fix your timestep](http://gafferongames.com/game-physics/fix-your-timestep/) article; mini2Dx is based on the last implementation.
 
 ## The Game Loop
