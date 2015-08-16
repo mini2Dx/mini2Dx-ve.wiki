@@ -10,5 +10,10 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 * Isometric TiledMap support
 
 ## Version 1.2.0
+* [artemis-odb](https://github.com/junkdog/artemis-odb) integration
+
+## Version 1.3.0
 * Utilities for building user interfaces
+
+## Version 1.4.0
 * Hexagonal TiledMap support
