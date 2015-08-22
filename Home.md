@@ -30,6 +30,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
 * Structuring your code
   * [ScreenBasedGame](https://github.com/mini2Dx/mini2Dx/wiki/ScreenBasedGame)
   * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
+  * [Entity-Component-System pattern](https://github.com/mini2Dx/mini2Dx/wiki/Entity-Component-System-pattern)
 * Releasing your game
   * [Windows and Linux](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Windows-and-Linux)
   * [Mac OS X](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Mac-OS-X)
