@@ -14,6 +14,7 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 
 ## Version 1.3.0
 * Utilities for building user interfaces
+* LibGDX Collections support in Mdx.playerData service
 
 ## Version 1.4.0
 * Hexagonal TiledMap support
