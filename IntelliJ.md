@@ -1,4 +1,4 @@
-Once you have [generated your mini2Dx project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project) you're ready to import it into Eclipse.
+Once you have [generated your mini2Dx project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project) you're ready to import it into IntelliJ.
 
 ## Setting up IntelliJ
 
