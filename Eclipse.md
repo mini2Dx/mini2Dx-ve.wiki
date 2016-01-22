@@ -58,7 +58,6 @@ If you encounter a ```Unsupported major.minor version``` error, you have an inco
 
 It's best to release your project from the command line.
 
-* Windows and Linux
-* Mac OS X
-* Android
-* iOS
+* [Windows and Linux](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Windows-and-Linux)
+* [Mac OS X](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Mac-OS-X)
+* [Android and iOS](https://github.com/mini2Dx/mini2Dx/wiki/Releasing-your-game-on-Android-and-iOS)
