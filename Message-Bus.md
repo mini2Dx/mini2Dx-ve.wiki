@@ -69,6 +69,7 @@ There are several types of consumers available in minibus. Note that each consum
 | ImmediateMessageConsumer     | createImmediateConsumer(handler) | Creates a consumer that will process messages immediately as they are published |
 | DelayedMessageConsumer      | createDelayedConsumer(handler, delay);      |   Creates a consumer that will process messages after a specified delay (float value - in seconds) |
 | OnUpdateMessageConsumer | createOnUpdateConsumer(handler);      |    Creates a consumer that will process messages each frame |
+| ConcurrentMessageConsumer | createConcurrentConsumer(handler);      |    Creates a consumer that will process messages on a separate thread |
 
 ## Publish a message
 
