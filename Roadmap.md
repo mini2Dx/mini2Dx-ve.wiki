@@ -17,4 +17,7 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 * LibGDX Collections support in Mdx.playerData service
 
 ## Version 1.4.0
+* Replace UI styling JSON format with CSS-like format
+
+## Version 1.5.0
 * Hexagonal TiledMap support
