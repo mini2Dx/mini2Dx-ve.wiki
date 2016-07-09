@@ -27,6 +27,11 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [Saving and loading player data](https://github.com/mini2Dx/mini2Dx/wiki/Saving-and-loading-player-data)
   * [Converting objects to/from JSON](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-JSON)
   * [Converting objects to/from XML](https://github.com/mini2Dx/mini2Dx/wiki/Converting-objects-to-from-XML)
+* User Interfaces / HUDs
+  * [UI Introduction](https://github.com/mini2Dx/mini2Dx/wiki/UI-Introduction)
+  * [UiContainer](https://github.com/mini2Dx/mini2Dx/wiki/UiContainer)
+  * [UiElements](https://github.com/mini2Dx/mini2Dx/wiki/UiElements)
+  * [UiElements XML](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML)
 * Structuring your code
   * [ScreenBasedGame](https://github.com/mini2Dx/mini2Dx/wiki/ScreenBasedGame)
   * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
