@@ -1,3 +1,5 @@
+**Requires mini2Dx 1.3.0 or above**
+
 ## UI elements
 
 The following UI elements are currently supported by the framework:
