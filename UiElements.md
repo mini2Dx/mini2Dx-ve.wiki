@@ -30,6 +30,8 @@ The difference between a Modal and a Container is that a Modal can have navigati
 
 To simplify creating your UIs, all elements can be loaded and saved using ```Mdx.xml```. The following example shows an AlignedModal which contains two Rows that have a TextButton each.
 
+Note: the root element must always be called **data**.
+
 ```xml
 <?xml version="1.0"?>
 <data id="startGameModal">
@@ -74,4 +76,4 @@ If you want to call methods on the UI elements, you look look them up by their I
 TextButton newGameButton = (TextButton) modal.getElementById("newGameButton");
 ```
 
-Information on what XML fields are supported by different UiElements can be found on the UiElements XML wiki page.
+Information on what XML fields are supported by different UiElements can be found on the [UiElements XML wiki page](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML).
