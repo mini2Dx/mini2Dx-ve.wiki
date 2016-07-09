@@ -1,4 +1,4 @@
-The following shows all XML tags available for UiElements.
+The following shows all XML tags available for UiElements. For information on how to load/save UiElements with XML see the [UiElements page](https://github.com/mini2Dx/mini2Dx/wiki/UiElements).
 
 ## Common in all elements
 
