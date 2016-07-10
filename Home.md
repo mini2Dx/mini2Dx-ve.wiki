@@ -32,6 +32,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [UiContainer](https://github.com/mini2Dx/mini2Dx/wiki/UiContainer)
   * [UiElements](https://github.com/mini2Dx/mini2Dx/wiki/UiElements)
   * [UiElements XML](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML)
+  * [UI Themes](https://github.com/mini2Dx/mini2Dx/wiki/UI-Themes)
 * Structuring your code
   * [ScreenBasedGame](https://github.com/mini2Dx/mini2Dx/wiki/ScreenBasedGame)
   * [Dependency Injection](https://github.com/mini2Dx/mini2Dx/wiki/Dependency-Injection)
