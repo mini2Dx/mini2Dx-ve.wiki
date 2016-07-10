@@ -1,6 +1,21 @@
 Mini2Dx comes with built-in support for rendering [Tiled](http://www.mapeditor.org) maps.
 
-**Loading a Tiled map**
+## Set Up
+
+First add the mini2Dx-ui dependency to your core project.
+
+```gradle
+project(":core") {
+        ...
+        dependencies {
+                ...
+                compile "org.mini2Dx:mini2Dx-ui:$mini2DxVersion"
+                ...
+        }
+}
+```
+
+## Loading a Tiled map
 
 The following code shows how to load a Tiled map named 'example.tmx' and render it to the screen.
 
@@ -24,7 +39,7 @@ The following code shows how to load a Tiled map named 'example.tmx' and render 
 	}
 ```
 
-**Rendering sprites between layers**
+## Rendering sprites between layers
 
 Developers can extend the TiledMap class to allow for rendering of characters between layers and during map rendering.
 
@@ -44,7 +59,7 @@ public class GameMap extends TiledMap {
 }
 ```
 
-**Disposing of a TiledMap**
+## Disposing of a TiledMap
 
 When you're finishing with your TiledMap instance, it is good practice to dispose of the resource and free up memory.
 
