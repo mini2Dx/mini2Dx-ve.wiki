@@ -66,3 +66,24 @@ When you're finishing with your TiledMap instance, it is good practice to dispos
 ```java
 tiledMap.dispose();
 ```
+
+## Tiles tearing when scaled
+
+A common problem when scaling a TiledMap is that there are visual gaps between tiles. The solution to this is to pad your tiles with an extra border pixel. The [tilepacker](https://github.com/mini2Dx/tilepacker) tool can automatically do this for you. The following is an example tilepacker config that automatically pads your tile images.
+
+```xml
+<tilePackerConfig>
+   <tileWidth>8</tileWidth>
+   <tileHeight>8</tileHeight>
+   <tilesetWidth>256</tilesetWidth>
+   <tilesetHeight>256</tilesetHeight>
+   <tilePadding>2</tilePadding>
+   <outputFormat>PNG</outputFormat>
+   <outputPath>./core/assets</outputPath>
+   <preventTearing>true</preventTearing>
+   <tiles class="java.util.ArrayList">
+   	  <string>./tile1.png</string>
+   	  <string>./tile2.png</string>
+   </tiles>
+</tilePackerConfig>
+```
