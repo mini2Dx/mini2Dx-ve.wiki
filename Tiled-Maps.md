@@ -69,7 +69,7 @@ tiledMap.dispose();
 
 ## Tiles tearing when scaled
 
-A common problem when scaling a TiledMap is that there are visual gaps between tiles. The solution to this is to pad your tiles with an extra border pixel. The [tilepacker](https://github.com/mini2Dx/tilepacker) tool can automatically do this for you. The following is an example tilepacker config that automatically pads your tile images.
+A common problem when scaling a TiledMap is that there are visual gaps between tiles. This is caused by float rounding when scaling images. The solution to this is to pad your tiles with an extra pixel around its borders. The [tilepacker](https://github.com/mini2Dx/tilepacker) tool can automatically do this for you. The following is an example tilepacker config that automatically pads your tile images.
 
 ```xml
 <tilePackerConfig>
