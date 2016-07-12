@@ -28,4 +28,8 @@ The following is an example of the default style for images taken from [default-
 As seen above, it is possible to change the style based on the ScreenSize (XS, SM, etc.).
 
 All UiElements are based on a box model similar to CSS box models.
+* Margin pushes the box size outwards/inwards.
+* Padding pushes the content inwards.
+
+![Box Model](../box-model.png)
 
