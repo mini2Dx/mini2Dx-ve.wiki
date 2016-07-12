@@ -31,5 +31,5 @@ All UiElements are based on a box model similar to CSS box models.
 * Margin pushes the box size outwards/inwards.
 * Padding pushes the content inwards.
 
-![Box Model](../box-model.png)
+![Box Model](./box-model.png)
 
