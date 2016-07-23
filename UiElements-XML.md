@@ -153,7 +153,7 @@ The following tags are available in every UiElement.
 <text>Hello, world!</text>
 
 <!-- (OPTIONAL) The horizontal alignment of the text; LEFT, CENTER or RIGHT -->
-<horizontalAlignment>example.atlas</horizontalAlignment>
+<horizontalAlignment>LEFT</horizontalAlignment>
 
 <!-- (OPTIONAL) True if the width of the label should fill the parent's width, false if the width should match the text width -->
 <responsive>true</responsive>
