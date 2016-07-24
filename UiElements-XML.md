@@ -57,6 +57,26 @@ The following tags are available in every UiElement.
 <layout>xs-12c</layout>
 ```
 
+## AlignedContainer
+
+```xml
+<!-- (OPTIONAL) Sets the vertical alignment of the AlignedContainer; TOP, BOTTOM or MIDDLE -->
+<verticalAlignment>MIDDLE</verticalAlignment>
+
+<!-- (OPTIONAL) Sets the horizontal alignment of the AlignedContainer; LEFT, RIGHT or CENTER -->
+<horizontalAlignment>CENTER</horizontalAlignment>
+
+<!-- (OPTIONAL) Sets the child elements of the AlignedContainer -->
+<children length="1">
+    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
+        <!-- element content here-->
+    </value>
+</children>
+
+<!-- (OPTIONAL) Sets layout rules -->
+<layout>xs-12c</layout>
+```
+
 ## AlignedModal
 
 ```xml
