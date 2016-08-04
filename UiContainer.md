@@ -60,6 +60,7 @@ Gdx.input.setInputProcessor(uiContainer);
 //or
 
 InputMultiplexer inputMultiplexer = new InputMultiplexer();
+inputMultiplexer.addProcessor(uiContainer);
 ...
-inputMultiplexer.add(0, uiContainer);
+Gdx.input.setInputProcessor(inputMultiplexer);
 ```
