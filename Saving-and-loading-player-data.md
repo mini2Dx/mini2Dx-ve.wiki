@@ -42,3 +42,13 @@ try {
    e.printStackTrace();
 }
 ```
+
+The specific storage locations per platform are as follows:
+
+| Platform      | Location      |
+| ------------- | ------------- |
+| Windows      | C:\Users\_user_\AppData\Roaming\\_yourGameIdentifier_ |
+| Mac OS X      | ~/Library/Application\ Support/_yourGameIdentifier_  |
+| Linux | ~/._yourGameIdentifier_  |
+| iOS | App Data Storage   |
+| Android | App Data Storage  |
