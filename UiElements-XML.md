@@ -182,6 +182,22 @@ The following tags are available in every UiElement.
 <textAnimation></textAnimation>
 ```
 
+## ProgressBar
+
+```xml
+<!-- (OPTIONAL) Sets minimum value; defaults to 0 -->
+<min>0</min>
+
+<!-- (OPTIONAL) Sets maximum value; defaults to 100 -->
+<max>100</max>
+
+<!-- (OPTIONAL) Sets the progress bar's current value, defaults to 0 -->
+<value>0</value>
+
+<!-- (OPTIONAL) Sets layout rules -->
+<layout>xs-12c</layout>
+```
+
 ## Row
 
 ```xml
