@@ -8,6 +8,7 @@ The following UI elements are currently supported by the framework:
 * [Image](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/Image.html)
 * [ImageButton](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/ImageButton.html)
 * [Label](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/Label.html)
+* ProgressBar
 * [ScrollBox](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/ScrollBox.html)
 * [Select](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/Select.html)
 * [TabView](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/TabView.html)
