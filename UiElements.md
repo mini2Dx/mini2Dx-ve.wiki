@@ -2,7 +2,7 @@
 
 ## UI elements
 
-The following UI elements are currently supported by the framework:
+All ui elements extend the [UiElement](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/UiElement.html) class. The following UI elements are currently supported by the framework:
 
 * [ContentButton](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/ContentButton.html)
 * [Image](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/element/Image.html)
