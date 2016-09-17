@@ -44,6 +44,14 @@ Mac OS X / Linux: ```gradlew launchDesktop```
 
 **Android**
 
+_1.3.0 or later_
+
+Windows: ```gradlew.bat launchAndroid```
+
+Mac OS X / Linux: ```gradlew launchAndroid```
+
+_pre-1.3.0_
+
 Windows: ```gradlew.bat android:installDebug android:run```
 
 Mac OS X / Linux: ```gradlew android:installDebug android:run```
