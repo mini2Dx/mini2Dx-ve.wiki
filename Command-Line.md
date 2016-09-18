@@ -32,7 +32,7 @@ To build your code, execute the following command.
 
 **Windows:** ```gradlew.bat clean build```
 
-**Mac OS X / Linux:** ```gradlew clean build```
+**Mac OS X / Linux:** ```./gradlew clean build```
 
 ## Running your project
 
@@ -40,7 +40,7 @@ To build your code, execute the following command.
 
 Windows: ```gradlew.bat launchDesktop```
 
-Mac OS X / Linux: ```gradlew launchDesktop```
+Mac OS X / Linux: ```./gradlew launchDesktop```
 
 **Android**
 
