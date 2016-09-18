@@ -48,21 +48,21 @@ _1.3.0 or later_
 
 Windows: ```gradlew.bat launchAndroid```
 
-Mac OS X / Linux: ```gradlew launchAndroid```
+Mac OS X / Linux: ```./gradlew launchAndroid```
 
 _pre-1.3.0_
 
 Windows: ```gradlew.bat android:installDebug android:run```
 
-Mac OS X / Linux: ```gradlew android:installDebug android:run```
+Mac OS X / Linux: ```./gradlew android:installDebug android:run```
 
 **iOS**
 
-```gradlew launchIPhoneSimulator```
+```./gradlew launchIPhoneSimulator```
 
-```gradlew launchIPadSimulator```
+```./gradlew launchIPadSimulator```
 
-```gradlew launchIOSDevice```
+```./gradlew launchIOSDevice```
 
 ## Releasing your game
 
