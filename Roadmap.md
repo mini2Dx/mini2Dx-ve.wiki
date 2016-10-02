@@ -17,7 +17,11 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 * LibGDX Collections support in Mdx.playerData service
 
 ## Version 1.4.0
-* Replace UI theme JSON format with an easier to manage format
+* Decouple LibGDX-specific code
+  * Internal code restructuring
+  * Won't break existing API
+  * Some methods will be deprecated and removed in future releases
+* Hexagonal TiledMap support
 
 ## Version 1.5.0
-* Hexagonal TiledMap support
+* Replace UI theme JSON format with an easier to manage format OR create UI editor to simplify theme creation
