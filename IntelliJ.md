@@ -13,7 +13,7 @@ If developing for iOS, you'll also need the following.
 
 * Mac OS X (iOS Development is only possible on Mac)
 * The latest XCode installed (available for free on the Mac App Store)
-* [RoboVM for IntelliJ](http://docs.robovm.com/getting-started/intellij.html)
+* [RoboVM for IntelliJ](http://robovm.mobidevelop.com/)
 
 ## Importing your project
 
