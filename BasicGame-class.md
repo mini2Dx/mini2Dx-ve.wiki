@@ -6,6 +6,7 @@ import org.mini2Dx.core.game.Mini2DxGame;
 import org.mini2Dx.core.graphics.Graphics;
 
 public class BasicGameExample extends BasicGame {
+	public static final String GAME_IDENTIFIER = "com.basic.game.example";
 
 	@Override
 	public void initialise() {
@@ -33,13 +34,11 @@ To launch your game via a desktop (PC/Mac/Linux) project, simply edit your main 
 
 ```java
 	public static void main(String [] args) {
-		LwjglApplicationConfiguration cfg = new LwjglApplicationConfiguration();
-		cfg.title = "A basic game";
-		cfg.width = 800;
-		cfg.height = 600;
-		cfg.vSyncEnabled = true;
-		cfg.foregroundFPS = 0;
-		cfg.backgroundFPS = 0;
-		new LwjglApplication(new DesktopMini2DxGame("org.mini2dx.sample.basicgameexample", new BasicGameExample()), cfg);
+		DesktopMini2DxConfig cfg = new DesktopMini2DxConfig(BasicGameExample.GAME_IDENTIFIER);
+        	cfg.title = "Basic Game Example";
+        	cfg.width = 800;
+        	cfg.height = 600;
+        	cfg.vSyncEnabled = true;
+        	new DesktopMini2DxGame(new BasicGameExample(), cfg);
 	}
 ```
