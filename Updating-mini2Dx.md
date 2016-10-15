@@ -7,9 +7,11 @@ The [RELEASE file in the repository](https://github.com/mini2Dx/mini2Dx/blob/mas
 Next, edit your build.gradle with the correct versions. Example:
 
 ```Groovy
-        mini2DxVersion = '1.0.1'
-        gdxVersion = '1.6.1'
-        roboVMVersion = '1.2.0'
+	mini2DxVersion = '1.3.0'
+	minibusVersion = '1.1.0'
+	miniscriptVersion='1.0.0-beta1'
+        gdxVersion = '1.9.4'
+        roboVMVersion = '2.2.0'
 ```
 
 ## Step 3: Refresh the dependencies in your IDE
