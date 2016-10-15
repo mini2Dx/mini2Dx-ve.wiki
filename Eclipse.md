@@ -14,7 +14,7 @@ If developing for iOS, you'll also need the following.
 
 * Mac OS X (iOS Development is only possible on Mac)
 * The latest XCode installed (available for free on the Mac App Store)
-* [RoboVM for Eclipse](http://robovm.com/support/documentation/#robovm-for-eclipse)
+* [RoboVM for Eclipse](http://robovm.mobidevelop.com/)
 
 ## Importing your project
 
