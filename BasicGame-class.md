@@ -35,10 +35,10 @@ To launch your game via a desktop (PC/Mac/Linux) project, simply edit your main 
 ```java
 	public static void main(String [] args) {
 		DesktopMini2DxConfig cfg = new DesktopMini2DxConfig(BasicGameExample.GAME_IDENTIFIER);
-        	cfg.title = "Basic Game Example";
-        	cfg.width = 800;
-        	cfg.height = 600;
-        	cfg.vSyncEnabled = true;
-        	new DesktopMini2DxGame(new BasicGameExample(), cfg);
+		cfg.title = "Basic Game Example";
+		cfg.width = 800;
+		cfg.height = 600;
+		cfg.vSyncEnabled = true;
+		new DesktopMini2DxGame(new BasicGameExample(), cfg);
 	}
 ```
