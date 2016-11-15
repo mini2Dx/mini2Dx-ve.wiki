@@ -4,10 +4,10 @@ One solution to this is to use a Message Bus pattern with the [minibus](https://
 
 ## Set Up
 
-First, add the following to your core project's dependencies in build.gradle. At the time of writing, the current minibus version is 1.1.0 so update the line with the latest version.
+First, add the following to your core project's dependencies in build.gradle. At the time of writing, the current minibus version is 1.1.1 so update the line with the latest version.
 
 ```gradle
-compile "org.mini2Dx:minibus:1.1.0"
+compile "org.mini2Dx:minibus:1.1.1"
 ```
 
 ## Creating a Message Bus
