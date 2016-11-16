@@ -23,7 +23,7 @@ The principle behind mini2Dx-ui is to write your UI once and be capable of it wo
 
 ## Grid System
 
-The UI uses a grid system that splits the game window into 12 columns - similar to [Bootstrap's Grid System](http://getbootstrap.com/css/#grid). The UI then categories the current game window width as a ScreenSize.
+The UI uses a grid system that splits the game window into 12 columns - similar to [Bootstrap's Grid System](http://getbootstrap.com/css/#grid). The UI then categorises the current game window width as a ScreenSize.
 
 These [ScreenSize](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/layout/ScreenSize.html) values are defined as follows:
 
