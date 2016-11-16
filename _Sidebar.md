@@ -33,6 +33,7 @@
 * [UiContainer](https://github.com/mini2Dx/mini2Dx/wiki/UiContainer)
 * [UiElements](https://github.com/mini2Dx/mini2Dx/wiki/UiElements)
 * [UiElements XML](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML)
+* [UI Navigation](https://github.com/mini2Dx/mini2Dx/wiki/UI-Navigation)
 * [Custom UI Themes](https://github.com/mini2Dx/mini2Dx/wiki/UI-Themes)
 
 **Structuring your code**
