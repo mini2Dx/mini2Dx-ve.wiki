@@ -1,6 +1,6 @@
 **Requires mini2Dx 1.3.0 or above**
 
-Before you can create UI elements, you need a [UiContainer](https://mini2dx.org/javadoc/1.3.0-beta7.0/org/mini2Dx/ui/UiContainer.html) to add them to. The UiContainer is responsible for laying out the UI and sending input through the element tree. The UiContainer requires an AssetManager for loading required themes and resources. If you want to use the default theme provided by mini2Dx-ui, you'll need to provide a FallbackFileHandleResolver to the AssetManager.
+Before you can create UI elements, you need a [UiContainer](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/ui/UiContainer.html) to add them to. The UiContainer is responsible for laying out the UI and sending input through the element tree. The UiContainer requires an AssetManager for loading required themes and resources. If you want to use the default theme provided by mini2Dx-ui, you'll need to provide a FallbackFileHandleResolver to the AssetManager.
 
 First let's set up a basic game that initialises and runs a UiContainer.
 
@@ -63,4 +63,16 @@ InputMultiplexer inputMultiplexer = new InputMultiplexer();
 inputMultiplexer.addProcessor(uiContainer);
 ...
 Gdx.input.setInputProcessor(inputMultiplexer);
+```
+
+## Sending controller input to the UiContainer
+
+The framework provides several input handling implementations for different controllers. All controller input handling classes implement [ControllerUiInput](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/ui/controller/ControllerUiInput.html). The following example shows how to connect an Xbox 360 controller to the UiContainer.
+
+```java
+//See Input Handling wiki page for initialising the controller
+Xbox360Controller controller = ...
+
+Xbox360UiInput xbox360UiInput = new Xbox360UiInput(uiContainer);
+controller.addListener(xbox360UiInput);
 ```
