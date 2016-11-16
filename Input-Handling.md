@@ -30,10 +30,12 @@ case ControllerType.XBOX_360:
 }
 ```
 
+The framework will return an implementation of [MdxController](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/core/controller/MdxController.html) corresponding to controller, for example [Xbox360Controller](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/core/controller/Xbox360Controller.html)
+
 Once you have your controller instance you can attach listeners to it. The API also provides adapter classes for you to extend in case you don't want to implement the listener interfaces.
 
-* Xbox360ControllerListener / Xbox360ControllerAdapter
-* XboxOneControllerListener / XboxOneControllerAdapter
+* [Xbox360ControllerListener](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/core/controller/xbox360/Xbox360ControllerListener.html) / [Xbox360ControllerAdapter](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/core/controller/xbox360/Xbox360ControllerAdapter.html)
+* [XboxOneControllerListener](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/core/controller/xboxone/XboxOneControllerListener.html) / [XboxOneControllerAdapter](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/core/controller/xboxone/XboxOneControllerAdapter.html)
 
 ### Handling dead zones
 
