@@ -1,6 +1,6 @@
-**Requires mini2Dx 1.3.0 or above**
+**This documentation is for 1.3.0**
 
-The following shows all XML tags available for UiElements. For information on how to load/save UiElements with XML see the [UiElements page](https://github.com/mini2Dx/mini2Dx/wiki/UiElements).
+The following shows all XML tags available for UiElements. For information on how to load/save UiElements with XML see the [UiElements page](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-1.3.0).
 
 ## Common in all elements
 
