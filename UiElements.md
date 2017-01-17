@@ -49,8 +49,13 @@ Note: the root element must always be called **data**.
             <children length="1">
             	<value class="org.mini2Dx.ui.element.TextButton" id="newGameButton">
             		<visibility>VISIBLE</visibility>
-            		<text>New Game</text>
-            		<textAlignment>CENTER</textAlignment>
+            		<children length="1">
+				<value class="org.mini2Dx.ui.element.Label">
+					<visibility>VISIBLE</visibility>
+					<text>New Game</text>
+		            		<horizontalAlignment>CENTER</horizontalAlignment>
+				</value>
+			</children>
             	</value>
             </children>
         </value>
@@ -59,8 +64,13 @@ Note: the root element must always be called **data**.
             <children length="1">
             	<value class="org.mini2Dx.ui.element.TextButton" id="quitGameButton">
             		<visibility>VISIBLE</visibility>
-            		<text>New Game</text>
-            		<textAlignment>CENTER</textAlignment>
+            		<children length="1">
+				<value class="org.mini2Dx.ui.element.Label">
+					<visibility>VISIBLE</visibility>
+					<text>Quit Game</text>
+		            		<horizontalAlignment>CENTER</horizontalAlignment>
+				</value>
+			</children>
             	</value>
             </children>
         </value>
