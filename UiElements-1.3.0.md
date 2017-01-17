@@ -1,4 +1,4 @@
-**Requires mini2Dx 1.3.0 or above**
+**This documentation is for 1.3.x**
 
 ## UI elements
 
