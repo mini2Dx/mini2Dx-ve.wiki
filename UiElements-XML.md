@@ -1,4 +1,4 @@
-**Requires mini2Dx 1.3.0 or above**
+**This documentation is for 1.4.0 or above. For 1.3.0, see [here](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML-1.3.0)**
 
 The following shows all XML tags available for UiElements. For information on how to load/save UiElements with XML see the [UiElements page](https://github.com/mini2Dx/mini2Dx/wiki/UiElements).
 
@@ -17,7 +17,28 @@ The following tags are available in every UiElement.
 <zIndex>0<zIndex> 
 ```
 
+## Common in all parent elements
+
+For any [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html) implementation the following tags are also available in addition to the above common tags.
+
+```xml
+<!-- (OPTIONAL) Sets layout rules -->
+<layout>xs-12c</layout>
+
+<!-- (OPTIONAL) Set the layout order of child elements. Can be COLUMN or COLUMN_REVERSE -->
+<flexDirection>COLUMN</flexDirection>
+
+<!-- (OPTIONAL) Sets the child elements of the element -->
+<children length="1">
+    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
+        <!-- element content here-->
+    </value>
+</children>
+```
+
 ## AbsoluteContainer
+
+[AbsoluteContainer](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/AbsoluteContainer.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ```xml
 <!-- (OPTIONAL) Sets x pixel coordinate of the AbsoluteContainer -->
@@ -25,19 +46,11 @@ The following tags are available in every UiElement.
 
 <!-- (OPTIONAL) Sets y pixel coordinate of the AbsoluteContainer -->
 <y>0</y>
-
-<!-- (OPTIONAL) Sets the child elements of the AbsoluteContainer -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
 ```
 
 ## AbsoluteModal
+
+[AbsoluteModal](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/AbsoluteModal.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ```xml
 <!-- (OPTIONAL) Sets x pixel coordinate of the AbsoluteModal-->
@@ -45,19 +58,11 @@ The following tags are available in every UiElement.
 
 <!-- (OPTIONAL) Sets y pixel coordinate of the AbsoluteModal-->
 <y>0</y>
-
-<!-- (OPTIONAL) Sets the child elements of the AbsoluteModal -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
 ```
 
 ## AlignedContainer
+
+[AlignedContainer](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/AlignedContainer.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ```xml
 <!-- (OPTIONAL) Sets the vertical alignment of the AlignedContainer; TOP, BOTTOM or MIDDLE -->
@@ -65,19 +70,11 @@ The following tags are available in every UiElement.
 
 <!-- (OPTIONAL) Sets the horizontal alignment of the AlignedContainer; LEFT, RIGHT or CENTER -->
 <horizontalAlignment>CENTER</horizontalAlignment>
-
-<!-- (OPTIONAL) Sets the child elements of the AlignedContainer -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
 ```
 
 ## AlignedModal
+
+[AlignedModal](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/AlignedModal.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ```xml
 <!-- (OPTIONAL) Sets the vertical alignment of the AlignedModal; TOP, BOTTOM or MIDDLE -->
@@ -85,47 +82,19 @@ The following tags are available in every UiElement.
 
 <!-- (OPTIONAL) Sets the horizontal alignment of the AlignedModal; LEFT, RIGHT or CENTER -->
 <horizontalAlignment>CENTER</horizontalAlignment>
-
-<!-- (OPTIONAL) Sets the child elements of the AlignedModal -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
 ```
 
 ## Column
 
-```xml
-<!-- (OPTIONAL) Sets the child elements of the column -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
+[Column](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Column.html) is the default implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
-```
+## Button
 
-## ContentButton
+[Button](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Button.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ```xml
-<!-- (OPTIONAL) Sets the child elements of the ContentButton -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-
 <!-- (OPTIONAL) Sets if the button is enabled -->
 <enabled>true</enabled>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
 ```
 
 ## Image
@@ -149,22 +118,7 @@ The following tags are available in every UiElement.
 
 ## ImageButton
 
-```xml
-<!-- (REQUIRED) The texture to fetch from the AssetManager, or if using an atlas, the atlas name to lookup -->
-<texturePath>example.png</texturePath>
-
-<!-- (OPTIONAL) The name of the atlas to fetch from the AssetManager -->
-<atlas>example.atlas</atlas>
-
-<!-- (OPTIONAL) True if the image should scale proportionally to fill the parent's width -->
-<responsive>true</responsive>
-
-<!-- (OPTIONAL) Sets if the button is enabled -->
-<enabled>true</enabled>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
-```
+[ImageButton](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ImageButton.html) is a utility implementation of [Button](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Button.html) and has the same XML properties. Requires an Image child element.
 
 ## Label
 
@@ -200,36 +154,37 @@ The following tags are available in every UiElement.
 
 ## Row
 
-```xml
-<!-- (OPTIONAL) Sets the child elements of the row -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-```
+[Row](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Row.html) a child class of [Column](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Column.html) and has the same XML properties.
 
 ## ScrollBox
 
-```xml
-<!-- (OPTIONAL) Sets the child elements of the ScrollBox -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
+[ScrollBox](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ScrollBox.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
+```xml
 <!-- (OPTIONAL) The scroll speed with the scroll up/down buttons are clicked -->
 <scrollFactor>0.005</scrollFactor>
 
 <!-- (OPTIONAL) The max height of the ScrollBox in pixels -->
 <maxHeight>192</maxHeight>
+```
 
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
+## TabView
+
+```xml
+<!-- (OPTIONAL) Sets the tabs elements of the TabView -->
+<tabs length="1">
+    <value class="org.mini2Dx.ui.element.Tab" id="tabIdHere">
+        <!-- tab content here-->
+    </value>
+</tabs>
+
+<!-- (OPTIONAL) Sets layout rules for the tab buttons -->
+<tabButtonLayout>xs-12c</tabButtonLayout>
 ```
 
 ## Tab
+
+[Tab](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Tab.html) is an implementation of [ParentUiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ```xml
 <!-- (OPTIONAL) The name to display for the tab -->
@@ -237,30 +192,6 @@ The following tags are available in every UiElement.
 
 <!-- (OPTIONAL) The icon to display for the tab -->
 <iconPath>texture.png</iconPath>
-
-<!-- (OPTIONAL) Sets the child elements of the tab -->
-<children length="1">
-    <value class="org.mini2Dx.ui.element.TextButton" id="elementIdHere">
-        <!-- element content here-->
-    </value>
-</children>
-```
-
-## TabView
-
-```xml
-<!-- (OPTIONAL) Sets the child elements of the column -->
-<tabs length="1">
-    <value class="org.mini2Dx.ui.element.Tab" id="tabIdHere">
-        <!-- tab content here-->
-    </value>
-</tabs>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
-
-<!-- (OPTIONAL) Sets layout rules for the tab buttons -->
-<tabButtonLayout>xs-12c</tabButtonLayout>
 ```
 
 ## TextBox
@@ -278,16 +209,4 @@ The following tags are available in every UiElement.
 
 ## TextButton
 
-```xml
-<!-- (OPTIONAL) Sets the text of the button -->
-<text>Click me</text>
-
-<!-- (OPTIONAL) Sets the alignment of the text within the button; LEFT, RIGHT or CENTER -->
-<textAlignment>CENTER</textAlignment>
-
-<!-- (OPTIONAL) Sets if the button is enabled -->
-<enabled>true</enabled>
-
-<!-- (OPTIONAL) Sets layout rules -->
-<layout>xs-12c</layout>
-```
+[TextButton](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/TextButton.html) is a utility implementation of [Button](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/Button.html) and has the same XML properties. Requires a Label child element.
