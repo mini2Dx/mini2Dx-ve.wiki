@@ -1,3 +1,7 @@
+**1.3.0 Documentation**
+* [UiElements](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-1.3.0)
+* [UiElements XML](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML-1.3.0)
+
 **0.10.x Documentation**
 * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project-0.10.x)
 * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
