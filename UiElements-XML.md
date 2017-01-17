@@ -1,4 +1,4 @@
-**This documentation is for 1.4.0 or above. For 1.3.0, see [here](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML-1.3.0)**
+**This documentation is for 1.4.0 or above. For 1.3.x, see [here](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML-1.3.0)**
 
 The following shows all XML tags available for UiElements. For information on how to load/save UiElements with XML see the [UiElements page](https://github.com/mini2Dx/mini2Dx/wiki/UiElements).
 
