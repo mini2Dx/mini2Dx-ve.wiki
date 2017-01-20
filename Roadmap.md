@@ -9,6 +9,6 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 ## Version 2.0.0
 * Decouple LibGDX-specific code
   * Internal code restructuring
-  * Minimal changes to existing API
+  * Minimal changes to existing API but LibGDX dependency will only exist for Desktop, Android and iOS
   * Some methods will be deprecated and removed in future releases
 * Additional platforms
