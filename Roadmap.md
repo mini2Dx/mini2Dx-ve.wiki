@@ -2,11 +2,13 @@ The current roadmap for mini2Dx is outlined below. This will be modified and upd
 
 If there are features you'd like to see, please add an issue to the [Issue Tracker](https://github.com/mini2Dx/mini2Dx/issues).
 
-## Version 1.5.0
+Version 1.5.0
+---------------------
 * Hexagonal TiledMap support
 * Replace UI theme JSON format with an easier to manage format AND/OR create UI editor to simplify theme creation
 
-## Version 2.0.0
+Version 2.0.0
+---------------------
 * Decouple LibGDX-specific code
   * Internal code restructuring
   * Minimal changes to existing API but LibGDX dependency will only exist for Desktop, Android and iOS
