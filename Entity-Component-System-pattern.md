@@ -1,10 +1,12 @@
 The [Entity-Component-System pattern](https://en.wikipedia.org/wiki/Entity_component_system) is an architectural pattern for decoupling different aspects of your game. mini2Dx provides access to this pattern via integration with the [artemis-odb framework](https://github.com/junkdog/artemis-odb).
 
-## Introduction
+Introduction
+------------------------------
 
 See [artemis-odb wiki](https://github.com/junkdog/artemis-odb/wiki/Introduction-to-Entity-Systems).
 
-## Set Up
+Set Up
+------------------------------
 
 **Requires mini2Dx 1.2.0 or above**
 
@@ -16,7 +18,8 @@ If not, you need to add the following dependency to your core project.
 compile "org.mini2Dx:mini2Dx-artemis-odb:$mini2DxVersion"
 ```
 
-## mini2Dx-artemis-odb
+mini2Dx-artemis-odb
+------------------------------
 
 mini2Dx-artemis-odb provides several classes to integrate artemis-odb with mini2Dx. Of course you can use existing artemis classes; the following provide capability for mini2Dx concepts such as interpolating and rendering.
 
@@ -24,7 +27,8 @@ mini2Dx-artemis-odb provides several classes to integrate artemis-odb with mini2
 * [InterpolatingEntitySystem](http://mini2dx.org/javadoc/1.2.0/com/artemis/system/InterpolatingEntitySystem.html)
 * [RenderingEntitySystem](http://mini2dx.org/javadoc/1.2.0/com/artemis/system/RenderingEntitySystem.html)
 
-## Example
+Example
+------------------------------
 
 We'll create a Component to store the position all of Entities.
 
