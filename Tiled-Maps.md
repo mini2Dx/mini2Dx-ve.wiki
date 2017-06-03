@@ -1,6 +1,7 @@
 Mini2Dx comes with built-in support for rendering [Tiled](http://www.mapeditor.org) maps.
 
-## Set Up
+Set Up
+------------------------------
 
 First add the mini2Dx-ui dependency to your core project.
 
@@ -15,7 +16,8 @@ project(":core") {
 }
 ```
 
-## Loading a Tiled map
+Loading a Tiled map
+------------------------------
 
 The following code shows how to load a Tiled map named 'example.tmx' and render it to the screen.
 
@@ -39,7 +41,8 @@ The following code shows how to load a Tiled map named 'example.tmx' and render 
 	}
 ```
 
-## Rendering sprites between layers
+Rendering sprites between layers
+------------------------------
 
 Developers can extend the TiledMap class to allow for rendering of characters between layers and during map rendering.
 
@@ -59,7 +62,8 @@ public class GameMap extends TiledMap {
 }
 ```
 
-## Disposing of a TiledMap
+Disposing of a TiledMap
+------------------------------
 
 When you're finishing with your TiledMap instance, it is good practice to dispose of the resource and free up memory.
 
@@ -67,7 +71,8 @@ When you're finishing with your TiledMap instance, it is good practice to dispos
 tiledMap.dispose();
 ```
 
-## Tiles tearing when scaled
+Tiles tearing when scaled
+------------------------------
 
 A common problem when scaling a TiledMap is that there are visual gaps between tiles. This is caused by float rounding when scaling images. The solution to this is to pad your tiles with an extra pixel around its borders. The [tilepacker](https://github.com/mini2Dx/tilepacker) tool can automatically do this for you. The following is an example tilepacker config that automatically pads your tile images.
 
