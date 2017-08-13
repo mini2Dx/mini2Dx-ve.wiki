@@ -2,35 +2,35 @@
 
 ## UI elements
 
-All ui elements extend the [UiElement](https://mini2dx.org/javadoc/latest/org/mini2Dx/ui/element/UiElement.html) class. The following UI elements are currently supported by the framework:
+All ui elements extend the [UiElement](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/UiElement.html) class. The following UI elements are currently supported by the framework:
 
-* [Button](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Button.html)
-* [Checkbox](http://mini2dx.org/javadoc/1.5.0/org/mini2Dx/ui/element/Checkbox.html) (1.5.0 or above)
-* [Image](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Image.html)
-* [Label](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Label.html)
-* [ProgressBar](http://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/ProgressBar.html)
-* [RadioButton](http://mini2dx.org/javadoc/1.5.0/org/mini2Dx/ui/element/RadioButton.html) (1.5.0 or above)
-* [ScrollBox](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/ScrollBox.html)
-* [Select](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Select.html)
-* [Slider](http://mini2dx.org/javadoc/1.5.0/org/mini2Dx/ui/element/Slider.html) (1.5.0 or above)
-* [TabView](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/TabView.html)
-* [Tab](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Tab.html)
-* [TextBox](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/TextBox.html)
+* [Button](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Button.html)
+* [Checkbox](http://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Checkbox.html) (1.5.0 or above)
+* [Image](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Image.html)
+* [Label](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Label.html)
+* [ProgressBar](http://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/ProgressBar.html)
+* [RadioButton](http://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/RadioButton.html) (1.5.0 or above)
+* [ScrollBox](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/ScrollBox.html)
+* [Select](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Select.html)
+* [Slider](http://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Slider.html) (1.5.0 or above)
+* [TabView](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/TabView.html)
+* [Tab](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Tab.html)
+* [TextBox](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/TextBox.html)
 
 There are also two utility classes for working with Buttons that contain a Label or Image:
-* [ImageButton](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/ImageButton.html)
-* [TextButton](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/TextButton.html)
+* [ImageButton](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/ImageButton.html)
+* [TextButton](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/TextButton.html)
 
 On top of these elements, there are layout elements for structuring the UI.
 
-* [Column](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Column.html) (can be set to width of multiple columns)
-* [Row](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/Row.html)
+* [Column](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Column.html) (can be set to width of multiple columns)
+* [Row](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/Row.html)
 
 Finally, to add your elements to the [UiContainer](https://github.com/mini2Dx/mini2Dx/wiki/UiContainer), you must use one of the following:
 
-* [AbsoluteContainer](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/AbsoluteContainer.html)
-* [AbsoluteModal](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/AbsoluteModal.html)
-* [AlignedModal](https://mini2dx.org/javadoc/1.4.9/org/mini2Dx/ui/element/AlignedModal.html)
+* [AbsoluteContainer](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/AbsoluteContainer.html)
+* [AbsoluteModal](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/AbsoluteModal.html)
+* [AlignedModal](https://mini2dx.org/javadoc/1.6.2/org/mini2Dx/ui/element/AlignedModal.html)
 
 The difference between a Modal and a Container is that a Modal can have navigation and hotkeys attached to it.
 
