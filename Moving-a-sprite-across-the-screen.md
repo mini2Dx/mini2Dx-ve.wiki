@@ -29,7 +29,7 @@ public class Player {
           //This method uses the lerp (linear interpolate) method from LibGDX 
           //to interpolate between the previous and current positions
           //and set the render coordinates correctly
-          point.interpolate(alpha);
+          point.interpolate(null, alpha);
      }
 
      public void render(Graphics g) {
