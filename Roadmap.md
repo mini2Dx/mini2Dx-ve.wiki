@@ -6,6 +6,8 @@ Version 1.7.0
 ---------------------
 * Simplified UI theme format
 * Additional UI layout capabilities
+  * Better support for element alignment + centering
+  * Better support for absolute element width + height values
 
 Version 2.0.0
 ---------------------
