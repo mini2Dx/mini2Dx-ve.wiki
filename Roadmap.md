@@ -4,10 +4,13 @@ If there are features you'd like to see, please add an issue to the [Issue Track
 
 Version 1.7.0
 ---------------------
-* Simplified UI theme format
-* Additional UI layout capabilities
+* Improved UI layout capabilities
   * Better support for element alignment + centering
   * Better support for absolute element width + height values
+
+Version 1.8.0
+---------------------
+* Simplified UI theme format
 
 Version 2.0.0
 ---------------------
