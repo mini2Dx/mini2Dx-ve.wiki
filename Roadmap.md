@@ -19,3 +19,4 @@ Version 2.0.0
   * Minimal changes to existing API but LibGDX dependency will only exist for Desktop, Android and iOS
   * Some methods will be deprecated and removed in future releases
 * Additional platforms
+* Internally handle interpolation phase so that developers don't need to implement it themselves
