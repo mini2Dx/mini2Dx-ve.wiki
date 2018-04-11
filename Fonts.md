@@ -15,7 +15,7 @@ parameter.minFilter = TextureFilter.Linear;
 
 FreeTypeFontGenerator generator = new FreeTypeFontGenerator(Gdx.files.internal("font.ttf"));
 
-Font myFont = generator.generateFont(parameter);
+BitmapFont myFont = generator.generateFont(parameter);
 myFont.setUseIntegerPositions(false);
 ```
 
