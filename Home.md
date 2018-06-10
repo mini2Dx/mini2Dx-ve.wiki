@@ -1,4 +1,4 @@
-Welcome to the mini2Dx-ve wiki! For Javadocs and Downloads, see the [official mini2Dx website](http://www.mini2Dx.org). The following documentation is available here.
+Welcome to the mini2Dx VE wiki! For Javadocs and Downloads, see the [official mini2Dx website](http://www.mini2Dx.org). The following documentation is available here.
 
 * [Versioning](https://github.com/mini2Dx/mini2Dx/wiki/mini2Dx-Versioning)
 
