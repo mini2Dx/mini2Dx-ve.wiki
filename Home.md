@@ -1,9 +1,8 @@
-Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2Dx website](http://www.mini2Dx.org). The following documentation is available here.
+Welcome to the mini2Dx-ve wiki! For Javadocs and Downloads, see the [official mini2Dx website](http://www.mini2Dx.org). The following documentation is available here.
 
-* [Roadmap](https://github.com/tomcashman/mini2Dx/wiki/Roadmap)
 * [Versioning](https://github.com/mini2Dx/mini2Dx/wiki/mini2Dx-Versioning)
 
-**1.4.x (or higher) Documentation**
+**1.7.x Documentation**
 * Getting Started
   * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
     * [Importing into Eclipse](https://github.com/mini2Dx/mini2Dx/wiki/Eclipse)
